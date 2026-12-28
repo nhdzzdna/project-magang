@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Beranda from './pages/Beranda';
 import Pkd from './pages/Pkd';
+import DetailDesa from './pages/DetailDesa';
 import ProfilBahaya from './pages/ProfilBahaya';
 import Peta from './pages/Peta';
 import Unduhan from './pages/Unduhan';
@@ -15,6 +16,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Beranda />} />
             <Route path="/pkd" element={<Pkd />} />
+            <Route path="/pkd/:desa" element={<DetailDesa />} />
             <Route path="/bahaya" element={<ProfilBahaya />} />
             <Route path="/peta" element={<Peta />} />
             <Route path="/unduhan" element={<Unduhan />} />
