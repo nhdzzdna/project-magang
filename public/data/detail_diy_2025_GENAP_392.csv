@@ -1,0 +1,393 @@
+Desa,Kabupaten_Kota,Kecamatan,Tahun,Tingkat_Ketangguhan,Indeks_Desa_Tangguh,Persen_Bukti_Verifikasi,Komponen_1_Layanan_Dasar,Komponen_2_Peraturan_Kebijakan,Komponen_3_Pencegahan_Mitigasi,Komponen_4_Kesiapsiagaan_Darurat,Komponen_5_Kesiapsiagaan_Pemulihan,Link_KoboToolbox
+Mulyodadi,Bantul,Bambanglipuro,2025,Tangguh Utama,"86,67",0,"0,8755910523","0,96","0,8","0,74","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidomulyo,Bantul,Bambanglipuro,2025,Tangguh Madya,"87,06",0,"0,858791231","0,9866666667","0,8","0,8466666667","0,8166666667",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumbermulyo,Bantul,Bambanglipuro,2025,Tangguh Pratama,"44,21",0,"0,8535365752","0,36","0,2","0,26","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banguntapan,Bantul,Banguntapan,2025,Tangguh Madya,"78,06",0,"0,9102306078","0,74","0,73","0,5","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Baturetno,Bantul,Banguntapan,2025,Tangguh Madya,"81,79",0,"0,9181089085","0,96","0,73","0,6",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jagalan,Bantul,Banguntapan,2025,Tangguh Madya,"69,55",0,"0,8267663464","0,8","0,67","0,6","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jambidan,Bantul,Banguntapan,2025,Tangguh Madya,"73,88",0,"0,8992093007","0,97","0,53","0,54","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Potorono,Bantul,Banguntapan,2025,Tangguh Madya,"71,57",0,"0,9007878301","0,76","0,73","0,53","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Singosaren,Bantul,Banguntapan,2025,Tangguh Madya,"70,1",0,"0,8850382222","0,8","0,53","0,43","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tamanan,Bantul,Banguntapan,2025,Tangguh Utama,"86,78",0,"0,8393643856",1,"0,8","0,66",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wirokerten,Bantul,Banguntapan,2025,Tangguh Madya,"74,71",0,"0,9070874052","0,97","0,53","0,6","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bantul,Bantul,Bantul,2025,Tangguh Madya,"81,62",0,"0,9291337451",1,"0,47","0,7",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Palbapang,Bantul,Bantul,2025,Tangguh Utama,"92,38",0,"0,9228315098",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ringinharjo,Bantul,Bantul,2025,Tangguh Madya,"71,4",0,"0,911812719","0,82","0,73","0,33","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sabdodadi,Bantul,Bantul,2025,Tangguh Madya,"79,34",0,"0,8897616863",1,"0,53","0,54","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Trirenggo,Bantul,Bantul,2025,Tangguh Utama,"84,41",0,"0,9370101373",1,"0,8","0,73","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Dlingo,Bantul,Dlingo,2025,Tangguh Utama,"87,3",0,"0,8866175229","0,96","0,8","0,67",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jatimulyo,Bantul,Dlingo,2025,Tangguh Utama,"89,38",0,"0,8559024543",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Mangunan,Bantul,Dlingo,2025,Tangguh Utama,"89,72",0,"0,9007845621",1,"0,8","0,87","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Muntuk,Bantul,Dlingo,2025,Tangguh Utama,"84,53",0,"0,8677162353","0,96","0,8","0,6","0,85",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Temuwuh,Bantul,Dlingo,2025,Tangguh Madya,"73,82",0,"0,8755896797","0,88","0,73","0,53","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Terong,Bantul,Dlingo,2025,Tangguh Utama,"86,88",0,"0,9559039869",1,"0,8","0,67","0,65",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girirejo,Bantul,Imogiri,2025,Tangguh Madya,"85,56",0,"0,8622006446","0,97","0,78375","0,835","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Imogiri,Bantul,Imogiri,2025,Tangguh Utama,"91,01",0,"0,9102321111",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangtalun,Bantul,Imogiri,2025,Tangguh Utama,"83,65",0,"0,9117999869","0,96","0,8","0,73","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangtengah,Bantul,Imogiri,2025,Tangguh Madya,"76,72",0,"0,8574777124","0,88","0,7",,"0,45",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kebonagung,Bantul,Imogiri,2025,Tangguh Utama,"89,64",0,"0,8314973203",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Selopamioro,Bantul,Imogiri,2025,Tangguh Madya,"79,11",0,"0,8204695163",1,"0,8","0,6","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sriharjo,Bantul,Imogiri,2025,Tangguh Utama,"89,5",0,"0,8598404183",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wukirsari,Bantul,Imogiri,2025,Tangguh Utama,"90,87",,,,,,,
+Canden,Bantul,Jetis,2025,Tangguh Utama,"83,35",0,"0,8866128824","0,83","0,8","0,6",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Patalan,Bantul,Jetis,2025,Tangguh Pratama,"57,05",0,"0,9118130654","0,55","0,33","0,57","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumberagung,Bantul,Jetis,2025,Tangguh Madya,"69,9",0,"0,858267951","0,74","0,5","0,515","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Trimulyo,Bantul,Jetis,2025,Tangguh Utama,"86,95",0,"0,8960581504","0,935","0,8","0,87","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bangunjiwo,Bantul,Kasihan,2025,Tangguh Utama,"91,1","37,5","0,9133830458",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngestiharjo,Bantul,Kasihan,2025,Tangguh Madya,"84,05",0,"0,828342768",1,"0,8","0,82","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tamantirto,Bantul,Kasihan,2025,Tangguh Madya,"82,06",0,"0,8803141373",1,"0,53","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtonirmolo,Bantul,Kasihan,2025,Tangguh Utama,"90,09",0,"0,9496060327",1,"0,8","0,66",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Donotirto,Bantul,Kretek,2025,Tangguh Utama,"84,34",0,"0,8598245033",1,"0,73",,"0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Parangtritis,Bantul,Kretek,2025,Tangguh Utama,"91,42",0,"0,903937281",1,"0,8","0,93",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtohargo,Bantul,Kretek,2025,Tangguh Utama,"89,93",0,"0,8409273595",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtomulyo,Bantul,Kretek,2025,Tangguh Madya,"66,37",0,"0,8472405948","0,77","0,4","0,87","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtosari,Bantul,Kretek,2025,Tangguh Utama,"85,73",0,"0,8425171503","0,89","0,8","0,87","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Guwosari,Bantul,Pajangan,2025,Tangguh Utama,"90,26",0,"0,8629887385",1,"0,8","0,9366666667",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangsari,Bantul,Pajangan,2025,Tangguh Utama,"90,83",,,,,,,
+Triwidadi,Bantul,Pajangan,2025,Tangguh Utama,"89,07",0,"0,8456676078",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Caturharjo,Bantul,Pandak,2025,Tangguh Madya,"85,31",0,"0,8968495981","0,985","0,735","0,64","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gilangharjo,Bantul,Pandak,2025,Tangguh Utama,"89,32",0,"0,9007905163",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Triharjo,Bantul,Pandak,2025,Tangguh Madya,"86,8",0,"0,8666635534",1,"0,8","0,78","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wijirejo,Bantul,Pandak,2025,Tangguh Utama,"87,5",0,"0,826763451",1,"0,8","0,97","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sitimulyo,Bantul,Piyungan,2025,Tangguh Utama,"89,14",0,"0,9480285033","0,96","0,8","0,67",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Srimartani,Bantul,Piyungan,2025,Tangguh Utama,"91,74",0,"0,918111817",1,"0,8","0,97","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Srimulyo,Bantul,Piyungan,2025,Tangguh Utama,"90,89",0,"0,9496073922",1,"0,8","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bawuran,Bantul,Pleret,2025,Tangguh Madya,"72,85",0,"0,8667677163","0,874","0,532","0,65","0,52",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pleret,Bantul,Pleret,2025,Tangguh Utama,"90,86",,,,,,,
+Segoroyoso,Bantul,Pleret,2025,Tangguh Madya,"69,71",0,"0,8488126405","0,81","0,6",,"0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wonokromo,Bantul,Pleret,2025,Tangguh Madya,"66,78",0,"0,8960623072","0,84","0,4","0,44","0,45",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wonolelo,Bantul,Pleret,2025,Tangguh Madya,"61,01",0,"0,8204680719","0,79","0,33","0,64","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Panjangrejo,Bantul,Pundong,2025,Tangguh Madya,"68,15",0,"0,8881780588","0,65","0,73","0,5","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Seloharjo,Bantul,Pundong,2025,Tangguh Utama,"84,94",0,"0,8645595621","0,96","0,8","0,7","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Srihardono,Bantul,Pundong,2025,Tangguh Madya,"81,76",0,"0,8818881699","0,96","0,8","0,73","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gadingharjo,Bantul,Sanden,2025,Tangguh Madya,"70,28",0,"0,8992053987","0,83","0,53","0,73","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gadingsari,Bantul,Sanden,2025,Tangguh Utama,"88,69",0,"0,8929137778","0,94","0,8","0,84",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Murtigading,Bantul,Sanden,2025,Tangguh Utama,"91,42",0,"0,903941",1,"0,8","0,93",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Srigading,Bantul,Sanden,2025,Tangguh Utama,"87,38",0,"0,8944863268","0,97","0,8","0,83","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Argodadi,Bantul,Sedayu,2025,Tangguh Madya,"77,83",0,"0,8645665278","0,86","0,7475","0,4825","0,6875",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Argomulyo,Bantul,Sedayu,2025,Tangguh Utama,"86,24",,,,,,,
+Argorejo,Bantul,Sedayu,2025,Tangguh Madya,"77,08",0,"0,8677154641","0,82","0,73","0,53","0,7",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Argosari,Bantul,Sedayu,2025,Tangguh Madya,"75,09",0,"0,8346380654","0,82","0,73","0,33","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bangunharjo,Bantul,Sewon,2025,Tangguh Utama,"87,38",0,"0,9244113007","0,96","0,73","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Panggungharjo,Bantul,Sewon,2025,Tangguh Madya,"77,22",0,"0,9322808039","0,85","0,8","0,6","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pendowoharjo,Bantul,Sewon,2025,Tangguh Utama,"86,35",0,"0,9118076667",1,"0,8","0,6","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Timbulharjo,Bantul,Sewon,2025,Tangguh Madya,"71,37",0,"0,9291348889","0,53","0,73","0,6",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Poncosari,Bantul,Srandakan,2025,Tangguh Madya,"62,82",0,"0,8456556078","0,54","0,53","0,67","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Trimurti,Bantul,Srandakan,2025,Tangguh Utama,"88,85",0,"0,8850307712",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargomulyo,Gunungkidul,Gedangsari,2025,Tangguh Madya,"83,78",0,"0,8874027778","0,985","0,765","0,665","0,675",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Mertelu,Gunungkidul,Gedangsari,2025,Tangguh Madya,"70,82",0,"0,8188909739","0,8","0,53","0,6","0,7",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngalang,Gunungkidul,Gedangsari,2025,Tangguh Madya,"77,9",0,"0,8283467647","0,88","0,73","0,63","0,65",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sampang,Gunungkidul,Gedangsari,2025,Tangguh Utama,"90,31",0,"0,8535421699",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Serut,Gunungkidul,Gedangsari,2025,Tangguh Madya,"79,11",0,"0,8519714967","0,83","0,8","0,53","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tegalrejo,Gunungkidul,Gedangsari,2025,Tangguh Madya,"72,32",0,"0,8771714183","0,83","0,47","0,8","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Watugajah,Gunungkidul,Gedangsari,2025,Tangguh Madya,"67,5",0,"0,8267642549","0,74","0,6","0,57","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Balong,Gunungkidul,Girisubo,2025,Tangguh Madya,"73,74",0,"0,8629943856","0,66","0,73","0,76","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jepitu,Gunungkidul,Girisubo,2025,Tangguh Utama,"90,02",0,"0,844100732",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jerukwudel,Gunungkidul,Girisubo,2025,Tangguh Madya,"77,4",0,"0,8881918301","0,82","0,73","0,6",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangawen,Gunungkidul,Girisubo,2025,Tangguh Madya,"79,02",0,"0,8440962418",1,"0,8","0,47","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Nglindur,Gunungkidul,Girisubo,2025,Tangguh Madya,"80,37",0,"0,8456709346",1,"0,8","0,7","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pucung,Gunungkidul,Girisubo,2025,Tangguh Utama,"91,06",0,"0,8787402549",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Songbanyu,Gunungkidul,Girisubo,2025,Tangguh Utama,"87,24",0,"0,8346440261",1,"0,8","0,97","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tileng,Gunungkidul,Girisubo,2025,Tangguh Utama,"89,98",0,"0,8425215229",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bejiharjo,Gunungkidul,Karangmojo,2025,Tangguh Utama,"85,7",0,"0,940157281",1,"0,8","0,7","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bendungan,Gunungkidul,Karangmojo,2025,Tangguh Madya,"53,8",0,"0,8275588301","0,58","0,365","0,285","0,25",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gedangrejo,Gunungkidul,Karangmojo,2025,Tangguh Madya,"75,84",0,"0,9511778627","0,67","0,53","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jatiayu,Gunungkidul,Karangmojo,2025,Tangguh Madya,"76,16",0,"0,8488260588","0,83","0,73","0,67","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangmojo,Gunungkidul,Karangmojo,2025,Tangguh Utama,"85,94",0,"0,8645551961",1,"0,8","0,9","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kelor,Gunungkidul,Karangmojo,2025,Tangguh Madya,"74,67",0,"0,9007853203","0,93","0,6","0,44","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngawis,Gunungkidul,Karangmojo,2025,Tangguh Utama,"89,68",0,"0,8661496405",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngipak,Gunungkidul,Karangmojo,2025,Tangguh Utama,"90,41",0,"0,8803054444",1,"0,8","0,9",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wiladeg,Gunungkidul,Karangmojo,2025,Tangguh Utama,"85,23",0,"0,8976333399","0,92","0,8","0,53",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Beji,Gunungkidul,Ngawen,2025,Tangguh Madya,"81,81",0,"0,8401627517","0,97","0,8","0,735","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jurangjero,Gunungkidul,Ngawen,2025,Tangguh Utama,"88,52",0,"0,8740112549",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kampung,Gunungkidul,Ngawen,2025,Tangguh Pratama,"55,19",0,"0,8314955294","0,66","0,27","0,5","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sambirejo,Gunungkidul,Ngawen,2025,Tangguh Madya,"79,55",0,"0,8692858072","0,75","0,735","0,835","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tancep,Gunungkidul,Ngawen,2025,Tangguh Utama,"89,09",0,"0,8929150784","0,96","0,8","0,83",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Watusigar,Gunungkidul,Ngawen,2025,Tangguh Madya,"77,47",0,"0,8440980915","0,96","0,53","0,54","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Katongan,Gunungkidul,Nglipar,2025,Tangguh Madya,"82,4",0,"0,9118099085","0,78","0,73","0,93","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kedungkeris,Gunungkidul,Nglipar,2025,Tangguh Madya,"80,93",0,"0,8409419542","0,8",,"0,67","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kedungpoh,Gunungkidul,Nglipar,2025,Tangguh Utama,"83,43",0,"0,8409498824","0,96","0,8","0,87","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Natah,Gunungkidul,Nglipar,2025,Tangguh Madya,"68,94",0,"0,8346456863","0,79","0,27","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Nglipar,Gunungkidul,Nglipar,2025,Tangguh Madya,"70,86",0,"0,8803131961","0,76","0,67","0,47","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pengkol,Gunungkidul,Nglipar,2025,Tangguh Madya,"74,16",0,"0,822042817","0,79","0,67","0,7","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pilangrejo,Gunungkidul,Nglipar,2025,Tangguh Utama,"83,97",0,"0,8440796928","0,87","0,8","0,74","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giring,Gunungkidul,Paliyan,2025,Tangguh Madya,"76,8",0,"0,858262915",1,"0,53",,"0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Grogol,Gunungkidul,Paliyan,2025,Tangguh Utama,"86,79",0,"0,8362172941",1,"0,8","0,87","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangasem,Gunungkidul,Paliyan,2025,Tangguh Madya,"64,04",0,"0,8362246144","0,685","0,535","0,37","0,475",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangduwet,Gunungkidul,Paliyan,2025,Tangguh Madya,"70,12",0,"0,9023606601","0,55","0,8","0,73","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Mulusan,Gunungkidul,Paliyan,2025,Tangguh Utama,"89,58",0,"0,8692978693",1,"0,8","0,9","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pampang,Gunungkidul,Paliyan,2025,Tangguh Madya,"81,56",0,"0,8803095948","0,88","0,67","0,84","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sodo,Gunungkidul,Paliyan,2025,Tangguh Madya,"72,32",0,"0,8440961307","0,84","0,8","0,2","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giriharjo,Gunungkidul,Panggang,2025,Tangguh Utama,"91,77",0,"0,9023558105",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girikarto,Gunungkidul,Panggang,2025,Tangguh Utama,"90,02",0,"0,844091085",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girimulyo,Gunungkidul,Panggang,2025,Tangguh Madya,"81,65",0,"0,9149598301","0,88","0,8","0,87","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girisekar,Gunungkidul,Panggang,2025,Tangguh Pratama,"50,68",0,"0,8393780523","0,36","0,4","0,3","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girisuko,Gunungkidul,Panggang,2025,Tangguh Madya,"81,77",0,"0,8173275098",1,"0,73","0,8","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giriwungu,Gunungkidul,Panggang,2025,Tangguh Utama,"89,48",0,"0,839370549",1,"0,8","0,93",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Beji,Gunungkidul,Patuk,2025,Tangguh Madya,"75,66",0,"0,841659546","0,8663636364","0,6790909091","0,6409090909","0,5363636364",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bunder,Gunungkidul,Patuk,2025,Tangguh Madya,"70,76",0,"0,8519659542","0,79","0,67",,"0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Nglanggeran,Gunungkidul,Patuk,2025,Tangguh Madya,"82,72",0,"0,8472297516","0,96","0,8","0,73","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Nglegi,Gunungkidul,Patuk,2025,Tangguh Pratama,"52,59",0,"0,8330744575","0,53","0,33","0,41","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngoro-Oro,Gunungkidul,Patuk,2025,Tangguh Utama,"86,61",0,"0,8535465294",1,"0,8","0,6",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Patuk,Gunungkidul,Patuk,2025,Tangguh Utama,"89,04",,,,,,,
+Pengkok,Gunungkidul,Patuk,2025,Tangguh Madya,"75,55",0,"0,8267672484","0,91","0,8","0,6","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Putat,Gunungkidul,Patuk,2025,Tangguh Madya,"68,32",0,"0,8472490327","0,83","0,47","0,44","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Salam,Gunungkidul,Patuk,2025,Tangguh Utama,"86,39",0,"0,836215817",1,"0,8","0,83","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Semoyo,Gunungkidul,Patuk,2025,Tangguh Madya,"80,03",0,"0,8094506601","0,97","0,8","0,7","0,45",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Terbah,Gunungkidul,Patuk,2025,Tangguh Pratama,"56,27",0,"0,8188974771","0,54","0,4","0,47","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banaran,Gunungkidul,Playen,2025,Tangguh Madya,"76,7",0,"0,8810410468","0,8369230769","0,6661538462","0,6461538462","0,6230769231",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bandung,Gunungkidul,Playen,2025,Tangguh Pratama,"53,51",0,"0,907087183","0,54","0,2","0,43","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banyusoco,Gunungkidul,Playen,2025,Tangguh Utama,"88,82",0,"0,8472437124",1,"0,8","0,84",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bleberan,Gunungkidul,Playen,2025,Tangguh Utama,"83,88",0,"0,8692886536",1,"0,8","0,73","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Dengok,Gunungkidul,Playen,2025,Tangguh Utama,"84,85",0,"0,9149631503",1,"0,8","0,74","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gading,Gunungkidul,Playen,2025,Tangguh Utama,"91,31",0,"0,966927",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Getas,Gunungkidul,Playen,2025,Tangguh Madya,"71,93",0,"0,8141779085","0,79","0,73","0,6","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Logandeng,Gunungkidul,Playen,2025,Tangguh Madya,"80,58",0,"0,9811018824",1,"0,53","0,74","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngawu,Gunungkidul,Playen,2025,Tangguh Madya,"65,41",0,"0,8818797582","0,58","0,47","0,57","0,7",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngleri,Gunungkidul,Playen,2025,Tangguh Madya,"73,92",0,"0,8189021895","0,68","0,73","0,61","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngunut,Gunungkidul,Playen,2025,Tangguh Utama,"84,4",0,"0,8598389085","0,96","0,8","0,81","0,65",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Playen,Gunungkidul,Playen,2025,Tangguh Madya,"79,33",,,,,,,
+Plembutan,Gunungkidul,Playen,2025,Tangguh Madya,"65,4",0,"0,8299231438","0,74","0,6","0,5","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bedoyo,Gunungkidul,Ponjong,2025,Tangguh Madya,"68,51",0,"0,8452413862","0,7481818182","0,5881818182","0,5336363636","0,4409090909",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Genjahan,Gunungkidul,Ponjong,2025,Tangguh Madya,"65,94",0,"0,8913437843","0,77","0,53","0,37","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gombang,Gunungkidul,Ponjong,2025,Tangguh Madya,"79,11",0,"0,7937011634",1,"0,8","0,73","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangasem,Gunungkidul,Ponjong,2025,Tangguh Pratama,"50,11",,,,,,,
+Kenteng,Gunungkidul,Ponjong,2025,Tangguh Pratama,"47,97",0,"0,8440825621","0,45","0,2","0,44","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ponjong,Gunungkidul,Ponjong,2025,Tangguh Pratama,"51,61",0,"0,8803183007","0,62","0,2","0,27","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sawahan,Gunungkidul,Ponjong,2025,Tangguh Utama,"87,81",0,"0,8504038824",1,"0,8","0,83","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidorejo,Gunungkidul,Ponjong,2025,Tangguh Madya,"80,14",0,"0,7763830392","0,91","0,8","0,56","0,85",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumbergiri,Gunungkidul,Ponjong,2025,Tangguh Madya,"77,06",0,"0,8251945882","0,84","0,8","0,73","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tambakromo,Gunungkidul,Ponjong,2025,Tangguh Madya,"66,61",0,"0,7952742222","0,68","0,67","0,4","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Umbulrejo,Gunungkidul,Ponjong,2025,Tangguh Madya,"82,28",0,"0,8944911503","0,92","0,67","0,77","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giriasih,Gunungkidul,Purwosari,2025,Tangguh Madya,"73,2",0,"0,8494500824","0,826","0,642","0,562","0,54",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giricahyo,Gunungkidul,Purwosari,2025,Tangguh Pratama,"56,08",0,"0,8110343987","0,58","0,47","0,2","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girijati,Gunungkidul,Purwosari,2025,Tangguh Madya,"76,87",0,"0,8440887386","0,89","0,8","0,63","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giripurwo,Gunungkidul,Purwosari,2025,Tangguh Madya,"64,21",,,,,,,
+Giritirto,Gunungkidul,Purwosari,2025,Tangguh Madya,"77,79",0,"0,8614190327",1,"0,67",,"0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bohol,Gunungkidul,Rongkop,2025,Tangguh Pratama,"47,19",0,"0,8314830458","0,33","0,4","0,2",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Botodayaan,Gunungkidul,Rongkop,2025,Tangguh Madya,"61,92",0,"0,8724504183","0,66","0,47","0,4","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangwuni,Gunungkidul,Rongkop,2025,Tangguh Madya,"77,54",0,"0,8488138562","0,92","0,635","0,62","0,7",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Melikan,Gunungkidul,Rongkop,2025,Tangguh Madya,"82,72",0,"0,8472462157","0,91","0,73","0,63",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Petir,Gunungkidul,Rongkop,2025,Tangguh Utama,"92,15",0,"0,9149768627",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pringombo,Gunungkidul,Rongkop,2025,Tangguh Utama,"91,11",0,"0,8803081634",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pucanganom,Gunungkidul,Rongkop,2025,Tangguh Madya,"72,92",0,"0,933855281","0,83","0,53","0,49","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Semugih,Gunungkidul,Rongkop,2025,Tangguh Madya,"74,12",0,"0,8441015033","0,93","0,47","0,53","0,85",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jetis,Gunungkidul,Saptosari,2025,Tangguh Madya,"77,65",0,"0,8551148824","0,83","0,73","0,8","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kanigoro,Gunungkidul,Saptosari,2025,Tangguh Madya,"81,25",50,"0,8551243987",1,"0,8","0,71","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kepek,Gunungkidul,Saptosari,2025,Tangguh Madya,"60,95",0,"0,9031533759","0,745","0,235","0,585","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Krambilsawit,Gunungkidul,Saptosari,2025,Tangguh Pratama,"57,34",0,"0,8346364118","0,56","0,4","0,63","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Monggol,Gunungkidul,Saptosari,2025,Tangguh Pratama,"50,01",0,"0,8204763595","0,4","0,2","0,64","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngloro,Gunungkidul,Saptosari,2025,Tangguh Madya,"69,92",0,"0,8157520392","0,87","0,6","0,67","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Planjan,Gunungkidul,Saptosari,2025,Tangguh Madya,"64,22",0,"0,8771677974","0,67","0,47","0,64","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Candirejo,Gunungkidul,Semanu,2025,Tangguh Pratama,"69,17",0,"0,8299155066","0,77","0,535","0,565","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Dadapayu,Gunungkidul,Semanu,2025,Tangguh Madya,"62,97",0,"0,8456674575","0,65","0,47","0,56","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngeposari,Gunungkidul,Semanu,2025,Tangguh Madya,"62,97",0,"0,8456698105","0,65","0,47","0,56","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pacarejo,Gunungkidul,Semanu,2025,Tangguh Madya,"83,24",0,"0,8314994771",1,"0,8","0,73","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Semanu,Gunungkidul,Semanu,2025,Tangguh Madya,"63,92",0,"0,8771671634","0,65","0,47","0,56","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bendung,Gunungkidul,Semin,2025,Tangguh Madya,"70,07",0,"0,8505516386","0,761","0,58","0,588","0,515",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bulurejo,Gunungkidul,Semin,2025,Tangguh Pratama,"53,23",0,"0,8409455817","0,56","0,4","0,2",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Candirejo,Gunungkidul,Semin,2025,Tangguh Utama,"89,1",,,,,,,
+Kalitekuk,Gunungkidul,Semin,2025,Tangguh Madya,"76,23",0,"0,8393709608",1,"0,53","0,58","0,7",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangsari,Gunungkidul,Semin,2025,Tangguh Madya,"63,57",,,,,,,
+Kemejing,Gunungkidul,Semin,2025,Tangguh Madya,"65,58",0,"0,8377978039","0,59","0,6","0,57","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pundungsari,Gunungkidul,Semin,2025,Tangguh Madya,"80,76",0,"0,8251918954",1,"0,8","0,9","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Rejosari,Gunungkidul,Semin,2025,Tangguh Madya,"67,9",0,"0,8267711895","0,74","0,6","0,56","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Semin,Gunungkidul,Semin,2025,Tangguh Pratama,"55,04",,,,,,,
+Sumberejo,Gunungkidul,Semin,2025,Tangguh Madya,"73,57",0,"0,9007867124","0,66","0,73","0,43","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banjarejo,Gunungkidul,Tanjungsari,2025,Tangguh Utama,"84,97",75,"0,9007858366","0,89","0,8","0,77","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargosari,Gunungkidul,Tanjungsari,2025,Tangguh Utama,"88,69",0,"0,8330749216",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kemadang,Gunungkidul,Tanjungsari,2025,Tangguh Utama,"87,96",0,"0,9086612614",1,"0,8","0,97","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kemiri,Gunungkidul,Tanjungsari,2025,Tangguh Utama,"90,73",0,"0,8677170654",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngestirejo,Gunungkidul,Tanjungsari,2025,Tangguh Utama,"84,31",0,"0,8236125229",1,"0,8","0,66","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giripanggung,Gunungkidul,Tepus,2025,Tangguh Madya,"85,63",50,"0,8614114523",1,"0,786","0,884","0,63",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Purwodadi,Gunungkidul,Tepus,2025,Tangguh Utama,"89,27",0,"0,9023609673",1,"0,8","0,97","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidoharjo,Gunungkidul,Tepus,2025,Tangguh Utama,"84,15",,,,,,,
+Sumberwungu,Gunungkidul,Tepus,2025,Tangguh Utama,"87,11",0,"0,8236087255",1,"0,8","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tepus,Gunungkidul,Tepus,2025,Tangguh Madya,"78,8",50,"0,8283334444",1,"0,73","0,87","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Baleharjo,Gunungkidul,Wonosari,2025,Tangguh Madya,"75,23",0,"0,8722134556","0,8321428571","0,6228571429","0,5864285714","0,6821428571",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Duwet,Gunungkidul,Wonosari,2025,Tangguh Madya,"76,73",0,"0,8425137647",1,"0,53","0,57","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gari,Gunungkidul,Wonosari,2025,Tangguh Utama,"87,03",0,"0,8677205033",1,"0,8","0,6",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangrejek,Gunungkidul,Wonosari,2025,Tangguh Madya,"66,94",0,"0,864549268","0,71","0,53","0,2","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangtengah,Gunungkidul,Wonosari,2025,Tangguh Madya,"81,23",,,,,,,
+Kepek,Gunungkidul,Wonosari,2025,Tangguh Madya,"63,44",,,,,,,
+Mulo,Gunungkidul,Wonosari,2025,Tangguh Pratama,"43,7",0,"0,8566804771","0,36","0,2",,,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Piyaman,Gunungkidul,Wonosari,2025,Tangguh Pratama,"39,61",0,"0,8535417516","0,2",,,,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pulutan,Gunungkidul,Wonosari,2025,Tangguh Utama,"88,8",0,"0,8834644183",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Selang,Gunungkidul,Wonosari,2025,Tangguh Utama,"91,43",0,"0,9244084379","0,96","0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Siraman,Gunungkidul,Wonosari,2025,Tangguh Madya,"81,32",0,"0,8724330261",1,"0,73","0,74","0,45",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wareng,Gunungkidul,Wonosari,2025,Tangguh Utama,"84,05",0,"0,8582634902",1,"0,8","0,53","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wonosari,Gunungkidul,Wonosari,2025,Tangguh Madya,"78,51",,,,,,,
+Wunung,Gunungkidul,Wonosari,2025,Tangguh Utama,"88,79",0,"0,8362200392",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banaran,Kulon Progo,Galur,2025,Tangguh Pratama,"81,61",0,"0,8346499141","0,91","0,7242857143","0,7857142857",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Brosot,Kulon Progo,Galur,2025,Tangguh Utama,"84,02",0,"0,8440958627",1,"0,8","0,77","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangsewu,Kulon Progo,Galur,2025,Tangguh Utama,"84,4",0,"0,8551189608","0,97","0,8",,"0,65",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kranggan,Kulon Progo,Galur,2025,Tangguh Utama,"83,54",0,"0,8330692418","0,96","0,67","0,83","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Nomporejo,Kulon Progo,Galur,2025,Tangguh Utama,"89,53",0,"0,8409544641",1,"0,8","0,93",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pandowan,Kulon Progo,Galur,2025,Tangguh Pratama,"53,92",0,"0,8157523595","0,47","0,4","0,47","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtorahayu,Kulon Progo,Galur,2025,Tangguh Utama,"87,52",0,"0,8189036863","0,97","0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giripurwo,Kulon Progo,Girimulyo,2025,Tangguh Madya,"87,16",0,"0,8362235213",1,"0,8","0,7325","0,975",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jatimulyo,Kulon Progo,Girimulyo,2025,Tangguh Utama,"89,12",,,,,,,
+Pendoworejo,Kulon Progo,Girimulyo,2025,Tangguh Utama,"87,34",0,"0,8346472222",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Purwosari,Kulon Progo,Girimulyo,2025,Tangguh Utama,"88,88",0,"0,8393632092",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banjararum,Kulon Progo,Kalibawang,2025,Tangguh Utama,"89,28",0,"0,8960629608",1,"0,8","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banjarasri,Kulon Progo,Kalibawang,2025,Tangguh Madya,"76,7",0,"0,8000036863",1,"0,8","0,57","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banjarharjo,Kulon Progo,Kalibawang,2025,Tangguh Utama,"85,46",0,"0,8251939085",1,"0,8","0,57",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banjaroyo,Kulon Progo,Kalibawang,2025,Tangguh Madya,"82,32",0,"0,8157505686","0,97","0,8","0,71","0,65",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargomulyo,Kulon Progo,Kokap,2025,Tangguh Madya,"82,82","84,38","0,8377956614","0,97","0,772","0,674","0,74",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargorejo,Kulon Progo,Kokap,2025,Tangguh Madya,"76,71",0,"0,823613915","0,97","0,73","0,6","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargotirto,Kulon Progo,Kokap,2025,Tangguh Utama,"88,06","68,75","0,8251963203",1,"0,8","0,83",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargowilis,Kulon Progo,Kokap,2025,Tangguh Madya,"81,92",0,"0,8157486275","0,91","0,8","0,47",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kalirejo,Kulon Progo,Kokap,2025,Tangguh Utama,"88,31",100,"0,8204871176",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bumirejo,Kulon Progo,Lendah,2025,Tangguh Madya,"78,79",0,"0,8703398617","0,9183333333","0,6216666667","0,7433333333","0,675",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gulurejo,Kulon Progo,Lendah,2025,Tangguh Utama,"85,62",0,"0,8440935752",1,"0,8","0,93","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jatirejo,Kulon Progo,Lendah,2025,Tangguh Pratama,"58,05",0,"0,8566892222","0,8","0,27","0,36","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngentakrejo,Kulon Progo,Lendah,2025,Tangguh Madya,"76,23",0,"0,8661516209",1,"0,53","0,6",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidorejo,Kulon Progo,Lendah,2025,Tangguh Madya,"69,88",,,,,,,
+Wahyuharjo,Kulon Progo,Lendah,2025,Tangguh Utama,"91,58",0,"0,8960575033",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banyuroto,Kulon Progo,Nanggulan,2025,Tangguh Utama,88,0,"0,8299264314",1,"0,8","0,81",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Donomulyo,Kulon Progo,Nanggulan,2025,Tangguh Utama,"89,02",0,"0,8440918497",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jatisarono,Kulon Progo,Nanggulan,2025,Tangguh Utama,"87,86",0,"0,8488133725","0,96","0,8","0,84",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kembang,Kulon Progo,Nanggulan,2025,Tangguh Utama,"88,98",0,"0,8425113922","0,96","0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tanjungharjo,Kulon Progo,Nanggulan,2025,Tangguh Utama,"88,42",0,"0,8440938431",1,"0,8","0,81",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wijimulyo,Kulon Progo,Nanggulan,2025,Tangguh Utama,"89,56",0,"0,8787413464",1,"0,8","0,87","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bojong,Kulon Progo,Panjatan,2025,Tangguh Madya,"72,27",0,"0,811025719","0,8145454545","0,6236363636","0,7118181818","0,4863636364",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bugel,Kulon Progo,Panjatan,2025,Tangguh Utama,"90,12",0,"0,8472413268",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Cerme,Kulon Progo,Panjatan,2025,Tangguh Pratama,"53,16",0,"0,7385829346","0,56","0,4","0,5","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Depok,Kulon Progo,Panjatan,2025,Tangguh Pratama,"55,85",0,"0,7401571765","0,58","0,47","0,54","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Garongan,Kulon Progo,Panjatan,2025,Tangguh Madya,"72,38",0,"0,8393788497","0,83","0,53","0,97","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gotakan,Kulon Progo,Panjatan,2025,Tangguh Utama,"86,58",0,"0,8094473268",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kanoman,Kulon Progo,Panjatan,2025,Tangguh Pratama,"52,22",0,"0,7322860588","0,61","0,4","0,2","0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Krembangan,Kulon Progo,Panjatan,2025,Tangguh Utama,"83,35",0,"0,8881889673",1,"0,8","0,77","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Panjatan,Kulon Progo,Panjatan,2025,Tangguh Madya,"65,59",0,"0,8047328301","0,59","0,8","0,47","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pleret,Kulon Progo,Panjatan,2025,Tangguh Madya,"73,23",,,,,,,
+Tayuban,Kulon Progo,Panjatan,2025,Tangguh Utama,"87,11",0,"0,8236260719",1,"0,8","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangsari,Kulon Progo,Pengasih,2025,Tangguh Madya,"82,55",0,"0,880539592","0,8842857143","0,7314285714","0,7242857143","0,85",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kedungsari,Kulon Progo,Pengasih,2025,Tangguh Utama,"84,9",0,"0,886615902","0,91","0,73",,1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margosari,Kulon Progo,Pengasih,2025,Tangguh Madya,"78,07",0,"0,9023596275","0,83","0,73","0,6",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pengasih,Kulon Progo,Pengasih,2025,Tangguh Madya,"80,21",,,,,,,
+Sendangsari,Kulon Progo,Pengasih,2025,Tangguh Madya,"68,68",0,"0,8393694837","0,72","0,6","0,4","0,65",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidomulyo,Kulon Progo,Pengasih,2025,Tangguh Utama,"90,01",,,,,,,
+Tawangsari,Kulon Progo,Pengasih,2025,Tangguh Utama,"84,62",0,"0,8724420458","0,82","0,73","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banjarsari,Kulon Progo,Samigaluh,2025,Tangguh Madya,"80,97","65,62","0,8418442456","0,9528571429","0,7528571429","0,6","0,7071428571",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gerbosari,Kulon Progo,Samigaluh,2025,Tangguh Utama,"91,72",0,"0,9007837843",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kebonharjo,Kulon Progo,Samigaluh,2025,Tangguh Utama,"83,77","62,5","0,8157521569",1,"0,8","0,63","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngargosari,Kulon Progo,Samigaluh,2025,Tangguh Madya,"80,27",0,"0,8456627712","0,96","0,8","0,54","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pagerharjo,Kulon Progo,Samigaluh,2025,Tangguh Madya,"77,19",0,"0,8629874771","0,96","0,8","0,53","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Purwoharjo,Kulon Progo,Samigaluh,2025,Tangguh Utama,"85,61",0,"0,8204761438",1,"0,8","0,6",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidoharjo,Kulon Progo,Samigaluh,2025,Tangguh Madya,"61,4",,,,,,,
+Banguncipto,Kulon Progo,Sentolo,2025,Tangguh Madya,"74,69",0,"0,8381909894","0,9","0,66625","0,75125","0,2875",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Demangrejo,Kulon Progo,Sentolo,2025,Tangguh Pratama,"45,51",0,"0,8204762157","0,33","0,27","0,34","0,25",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kaliagung,Kulon Progo,Sentolo,2025,Tangguh Madya,"80,6",0,"0,8299213333",1,"0,8","0,87","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Salamrejo,Kulon Progo,Sentolo,2025,Tangguh Madya,"81,16",0,"0,8488216797",1,"0,8","0,87","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sentolo,Kulon Progo,Sentolo,2025,Tangguh Madya,"79,65",0,"0,8551208431","0,96","0,8",,"0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Srikayangan,Kulon Progo,Sentolo,2025,Tangguh Madya,"80,5",0,"0,8267768105",1,"0,8","0,87","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sukoreno,Kulon Progo,Sentolo,2025,Tangguh Madya,"73,48",0,"0,8409365229",1,"0,53","0,8","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tuksono,Kulon Progo,Sentolo,2025,Tangguh Utama,"83,83",,,,,,,
+Demen,Kulon Progo,Temon,2025,Tangguh Pratama,49,0,"0,801567719","0,5","0,27",,"0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Glagah,Kulon Progo,Temon,2025,Tangguh Utama,"87,61",0,"0,8535504248",1,"0,8","0,9","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Jangkaran,Kulon Progo,Temon,2025,Tangguh Utama,"87,3",0,"0,8866084837",1,"0,8","0,97","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Janten,Kulon Progo,Temon,2025,Tangguh Madya,"67,59",0,"0,8031514118","0,83","0,47","0,7","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kalidengen,Kulon Progo,Temon,2025,Tangguh Utama,"89,19",0,"0,8330695294",1,"0,8","0,97","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kaligintung,Kulon Progo,Temon,2025,Tangguh Madya,"77,24",0,"0,8062901242","0,92","0,73","0,83","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangwuluh,Kulon Progo,Temon,2025,Tangguh Madya,"78,24",0,"0,8063033529","0,82","0,73",,"0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kebonrejo,Kulon Progo,Temon,2025,Tangguh Pratama,"46,75",0,"0,8267754118","0,41","0,2","0,47","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kedundang,Kulon Progo,Temon,2025,Tangguh Madya,"79,19",0,"0,8062992549",1,"0,8","0,6","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kulur,Kulon Progo,Temon,2025,Tangguh Pratama,"43,79",0,"0,7511911569","0,33","0,2",,"0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Palihan,Kulon Progo,Temon,2025,Tangguh Madya,"77,71",0,"0,8236142026","0,91","0,73","0,7","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Plumbon,Kulon Progo,Temon,2025,Tangguh Utama,"85,15",0,"0,7984138301","0,96","0,8","0,97","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sindutan,Kulon Progo,Temon,2025,Tangguh Pratama,"43,64",0,"0,8314907059","0,32","0,2","0,37","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Temon Kulon,Kulon Progo,Temon,2025,Tangguh Madya,"61,96",0,"0,8204641242","0,71","0,4","0,41","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Temon Wetan,Kulon Progo,Temon,2025,Tangguh Utama,"88,6",0,"0,8299187974",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bendungan,Kulon Progo,Wates,2025,Tangguh Madya,"74,5",0,"0,8245161466","0,8728571429","0,7228571429","0,6014285714","0,3857142857",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Giripeni,Kulon Progo,Wates,2025,Tangguh Madya,"79,82",0,"0,8755849608","0,83","0,8","0,73","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Karangwuni,Kulon Progo,Wates,2025,Tangguh Madya,"82,99",,,,,,,
+Kulwaru,Kulon Progo,Wates,2025,Tangguh Madya,"64,38",0,"0,8125941176","0,83","0,53","0,4","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ngestiharjo,Kulon Progo,Wates,2025,Tangguh Madya,"79,65",,,,,,,
+Sogan,Kulon Progo,Wates,2025,Tangguh Madya,"75,73",0,"0,8094400915","0,83","0,8","0,67","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Triharjo,Kulon Progo,Wates,2025,Tangguh Madya,"79,29",,,,,,,
+Jogotirto,Sleman,Berbah,2025,Tangguh Utama,"87,9",0,"0,8566873072",1,"0,8","0,87","0,85",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kalitirto,Sleman,Berbah,2025,Tangguh Madya,"82,47",0,"0,8173266667",1,"0,53","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangtirto,Sleman,Berbah,2025,Tangguh Utama,"84,24",0,"0,8629902484","0,96","0,73","0,71","0,9",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tegaltirto,Sleman,Berbah,2025,Tangguh Utama,"90,16",0,"0,8488220327",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Argomulyo,Sleman,Cangkringan,2025,Tangguh Utama,"88,84",0,"0,8746371438",1,"0,8","0,93","0,83",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Glagaharjo,Sleman,Cangkringan,2025,Tangguh Utama,"90,5",0,"0,8598389281",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Kepuharjo,Sleman,Cangkringan,2025,Tangguh Utama,"87,75",0,"0,8850307778",1,"0,8","0,87","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Umbulharjo,Sleman,Cangkringan,2025,Tangguh Utama,"84,72",0,"0,9007792222",1,"0,8","0,87","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wukirsari,Sleman,Cangkringan,2025,Tangguh Utama,"90,54",,,,,,,
+Caturtunggal,Sleman,Depok,2025,Tangguh Utama,"91,69",0,"0,9763759673",1,"0,8","0,74",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Condongcatur,Sleman,Depok,2025,Tangguh Utama,"91,31",0,"0,9669259673",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Maguwoharjo,Sleman,Depok,2025,Tangguh Utama,"92,01",0,"0,968502732",1,"0,73","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Ambarketawang,Sleman,Gamping,2025,Tangguh Utama,"86,12",0,"0,9039338105",1,"0,8","0,6","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Balecatur,Sleman,Gamping,2025,Tangguh Madya,"71,77",0,"0,9039337778","0,74","0,73","0,34","0,45",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Banyuraden,Sleman,Gamping,2025,Tangguh Utama,"88,76",0,"0,8818922614",1,"0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Nogotirto,Sleman,Gamping,2025,Tangguh Madya,"58,9",0,"0,9133882418","0,46","0,4","0,5",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Trihanggo,Sleman,Gamping,2025,Tangguh Madya,"72,46",0,"0,8503847647",1,"0,53","0,47","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidoagung,Sleman,Godean,2025,Tangguh Pratama,"75,65",0,"0,8906606107","0,8542857143","0,5728571429","0,6685714286","0,6571428571",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidoarum,Sleman,Godean,2025,Tangguh Pratama,"57,03",0,"0,9259831569","0,66","0,27","0,4","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidokarto,Sleman,Godean,2025,Tangguh Pratama,"56,84",0,"0,919683451","0,66","0,27","0,4","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidoluhur,Sleman,Godean,2025,Tangguh Utama,"90,72",0,"0,9007828627",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidomoyo,Sleman,Godean,2025,Tangguh Pratama,"54,34",0,"0,8362181765","0,66","0,27","0,4","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sidomulyo,Sleman,Godean,2025,Tangguh Utama,"89,02",,,,,,,
+Sidorejo,Sleman,Godean,2025,Tangguh Utama,"90,58",,,,,,,
+Purwomartani,Sleman,Kalasan,2025,Tangguh Utama,"94,09",0,"0,9795282222",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Selomartani,Sleman,Kalasan,2025,Tangguh Utama,"93,33",0,"0,9543323725",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tamanmartani,Sleman,Kalasan,2025,Tangguh Utama,"93,8",0,"0,9700791046",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtomartani,Sleman,Kalasan,2025,Tangguh Utama,"93,42",0,"0,9574788105",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangagung,Sleman,Minggir,2025,Tangguh Madya,"74,29",0,"0,8330670771","0,87","0,614","0,54","0,68",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangarum,Sleman,Minggir,2025,Tangguh Madya,"83,19",0,"0,8062896471",1,"0,8","0,6","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangmulyo,Sleman,Minggir,2025,Tangguh Utama,"89,16",0,"0,8488106078",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangrejo,Sleman,Minggir,2025,Tangguh Pratama,"50,62",0,"0,8456737908","0,57","0,2",,"0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sendangsari,Sleman,Minggir,2025,Tangguh Utama,"88,29",,,,,,,
+Sendangadi,Sleman,Mlati,2025,Tangguh Utama,"87,23",0,"0,8976357255",1,"0,8","0,73","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sinduadi,Sleman,Mlati,2025,Tangguh Utama,"86,56",0,"0,9653558693",1,"0,8","0,66","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumberadi,Sleman,Mlati,2025,Tangguh Pratama,"50,21",0,"0,8488111569","0,38","0,33","0,5","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tirtoadi,Sleman,Mlati,2025,Tangguh Utama,"89,78",0,"0,8692871765",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tlogoadi,Sleman,Mlati,2025,Tangguh Pratama,"46,62",0,"0,8456625033","0,32","0,33","0,3","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumberagung,Sleman,Moyudan,2025,Tangguh Madya,"74,46",0,"0,8429156405","0,88","0,7","0,48","0,4875",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumberarum,Sleman,Moyudan,2025,Tangguh Madya,"80,54",0,"0,8314987451",1,"0,8","0,46","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumberrahayu,Sleman,Moyudan,2025,Tangguh Madya,"75,24",0,"0,8314992418","0,96","0,8","0,43","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumbersari,Sleman,Moyudan,2025,Tangguh Madya,"78,65",0,"0,8551133856","0,97","0,73","0,7","0,35",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Donoharjo,Sleman,Ngaglik,2025,Tangguh Madya,"68,93",0,"0,8708553333","0,79","0,47","0,63","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Minomartani,Sleman,Ngaglik,2025,Tangguh Madya,"66,23",0,"0,8409358366","0,57","0,67","0,8","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sardonoharjo,Sleman,Ngaglik,2025,Tangguh Utama,"91,66",0,"0,965353451",1,"0,8","0,97","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sariharjo,Sleman,Ngaglik,2025,Tangguh Utama,"90,62",0,"0,9307033399",1,"0,8","0,97","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sinduharjo,Sleman,Ngaglik,2025,Tangguh Madya,"82,98",0,"0,9259836144","0,92","0,6","0,97","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sukoharjo,Sleman,Ngaglik,2025,Tangguh Utama,"90,22",0,"0,900784098",1,"0,8","0,87","0,95",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bimomartani,Sleman,Ngemplak,2025,Tangguh Madya,"80,66",0,"0,8488154837","0,97","0,73","0,77","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sindumartani,Sleman,Ngemplak,2025,Tangguh Utama,"89,98",0,"0,8425246078",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Umbulmartani,Sleman,Ngemplak,2025,Tangguh Utama,"90,73",0,"0,8677196928",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wedomartani,Sleman,Ngemplak,2025,Tangguh Utama,"91,39",0,"0,8897631634",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Widodomartani,Sleman,Ngemplak,2025,Tangguh Utama,"89,4",0,"0,8566922745",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Candibinangun,Sleman,Pakem,2025,Tangguh Utama,"86,65",0,"0,8551195882",1,"0,8",,,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Hargobinangun,Sleman,Pakem,2025,Tangguh Madya,"68,47",0,"0,8472401046","0,59","0,8","0,63","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Harjobinangun,Sleman,Pakem,2025,Tangguh Madya,"67,2",0,"0,8551099085","0,93","0,4","0,63","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pakembinangun,Sleman,Pakem,2025,Tangguh Utama,"87,28",0,"0,8661289739","0,96","0,8","0,73",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Purwobinangun,Sleman,Pakem,2025,Tangguh Madya,"63,04",0,"0,8346401046","0,63","0,53","0,7","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bokoharjo,Sleman,Prambanan,2025,Tangguh Madya,"78,34",0,"0,8569479575","0,8233333333","0,7","0,7216666667","0,7333333333",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Gayamharjo,Sleman,Prambanan,2025,Tangguh Utama,"85,28",0,"0,809443634",1,"0,8",,,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Madurejo,Sleman,Prambanan,2025,Tangguh Madya,"76,07",0,"0,8755802157","0,79","0,73","0,63","0,55",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sambirejo,Sleman,Prambanan,2025,Tangguh Madya,"70,23",,,,,,,
+Sumberharjo,Sleman,Prambanan,2025,Tangguh Utama,"88,92",0,"0,8740086797","0,96","0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wukirharjo,Sleman,Prambanan,2025,Tangguh Madya,"81,34",0,"0,8031435556","0,91","0,8","0,7","0,75",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margoagung,Sleman,Seyegan,2025,Tangguh Madya,"62,7",0,"0,8299184902","0,62","0,4","0,43","0,8",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margodadi,Sleman,Seyegan,2025,Tangguh Utama,"84,77",0,"0,8456632026",1,"0,8","0,84","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margokaton,Sleman,Seyegan,2025,Tangguh Madya,"60,29",0,"0,8362177843","0,71","0,27","0,47","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margoluwih,Sleman,Seyegan,2025,Tangguh Madya,"67,26",0,"0,8236271765","0,78","0,53","0,58","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margomulyo,Sleman,Seyegan,2025,Tangguh Madya,"81,56",0,"0,851969732","0,96","0,8","0,6",,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Caturharjo,Sleman,Sleman,2025,Tangguh Utama,"89,38",,,,,,,
+Pandowoharjo,Sleman,Sleman,2025,Tangguh Utama,"90,39",0,"0,8897610654","0,96","0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tridadi,Sleman,Sleman,2025,Tangguh Utama,"90,16",0,"0,8818842026",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Triharjo,Sleman,Sleman,2025,Tangguh Utama,"90,52",,,,,,,
+Trimulyo,Sleman,Sleman,2025,Tangguh Utama,"86,62",,,,,,,
+Banyurejo,Sleman,Tempel,2025,Tangguh Utama,"84,27",0,"0,8188898105",1,"0,8","0,87","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Lumbungrejo,Sleman,Tempel,2025,Tangguh Utama,"84,66",0,"0,8220289085",1,"0,8","0,9","0,6",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Margorejo,Sleman,Tempel,2025,Tangguh Utama,"90,02",0,"0,8440873922",1,"0,8","0,97",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Merdikorejo,Sleman,Tempel,2025,Tangguh Utama,"88,69",0,"0,8330653072",1,"0,8","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Mororejo,Sleman,Tempel,2025,Tangguh Pratama,"55,62",0,"0,8188954575","0,66","0,33",,"0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Pondokrejo,Sleman,Tempel,2025,Tangguh Madya,"76,73",0,"0,8425156601","0,79","0,8","0,77","0,4",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Sumberrejo,Sleman,Tempel,2025,Tangguh Madya,"82,82",0,"0,845661085","0,82","0,73","0,87",1,https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Tambakrejo,Sleman,Tempel,2025,Tangguh Madya,"70,08",0,"0,8094434967","0,97","0,53","0,63","0,2",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Bangunkerto,Sleman,Turi,2025,Tangguh Madya,"74,06",0,"0,8574793121","0,7775","0,665","0,7275","0,5",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Donokerto,Sleman,Turi,2025,Tangguh Madya,"66,42",0,"0,8472439477","0,68","0,6",,"0,3",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Girikerto,Sleman,Turi,2025,Tangguh Madya,"72,54",0,"0,8362147516","0,81","0,6","0,77","0,45",https://ee-eu.kobotoolbox.org/x/z0NmERo5
+Wonokerto,Sleman,Turi,2025,Tangguh Madya,"80,75",,,,,,,
