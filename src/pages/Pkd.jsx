@@ -16,6 +16,8 @@ const BAR_COLOR = {
   'Tangguh Pratama': 'bg-red-600',
 };
 
+const PAGE_SIZE = 10;
+
 function parseIndeks(val) {
   if (!val) return 0;
   return parseFloat(String(val).replace(',', '.')) || 0;
@@ -28,6 +30,7 @@ export default function Pkd() {
   const [search, setSearch] = useState('');
   const [selectedKab, setSelectedKab] = useState('Semua');
   const [selectedKat, setSelectedKat] = useState('Semua');
+  const [currentPage, setCurrentPage] = useState(1);
 
   useEffect(() => {
     loadCsv('/data/PKD_DIY_2025.csv')
@@ -85,6 +88,17 @@ export default function Pkd() {
       return matchSearch && matchKab && matchKat;
     });
   }, [data, search, selectedKab, selectedKat]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredData.length / PAGE_SIZE));
+  const safePage = Math.min(currentPage, totalPages);
+
+  const paginatedData = useMemo(() => {
+    const start = (safePage - 1) * PAGE_SIZE;
+    return filteredData.slice(start, start + PAGE_SIZE);
+  }, [filteredData, safePage]);
+
+  const startIndex = filteredData.length === 0 ? 0 : (safePage - 1) * PAGE_SIZE + 1;
+  const endIndex = Math.min(safePage * PAGE_SIZE, filteredData.length);
 
   const handleDownloadCsv = () => {
     if (filteredData.length === 0) return;
@@ -215,13 +229,19 @@ export default function Pkd() {
           <input
             type="text"
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => {
+              setSearch(e.target.value);
+              setCurrentPage(1);
+            }}
             placeholder="Cari desa atau kecamatan..."
             className="flex-1 px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-orange-500"
           />
           <select
             value={selectedKab}
-            onChange={(e) => setSelectedKab(e.target.value)}
+            onChange={(e) => {
+              setSelectedKab(e.target.value);
+              setCurrentPage(1);
+            }}
             className="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-orange-500"
           >
             <option value="Semua">Semua Kabupaten</option>
@@ -231,7 +251,10 @@ export default function Pkd() {
           </select>
           <select
             value={selectedKat}
-            onChange={(e) => setSelectedKat(e.target.value)}
+            onChange={(e) => {
+              setSelectedKat(e.target.value);
+              setCurrentPage(1);
+            }}
             className="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-orange-500"
           >
             <option value="Semua">Semua Kategori</option>
@@ -248,7 +271,15 @@ export default function Pkd() {
         </div>
 
         <p className="text-xs text-slate-500 mb-3">
-          Menampilkan {filteredData.length} dari {data.length} desa
+          Menampilkan{' '}
+          <span className="font-bold text-slate-700">
+            {startIndex.toLocaleString('id-ID')}–{endIndex.toLocaleString('id-ID')}
+          </span>{' '}
+          dari{' '}
+          <span className="font-bold text-slate-700">
+            {filteredData.length.toLocaleString('id-ID')}
+          </span>{' '}
+          desa
         </p>
 
         {/* Table */}
@@ -266,7 +297,7 @@ export default function Pkd() {
               </tr>
             </thead>
             <tbody>
-              {filteredData.map((row, idx) => {
+              {paginatedData.map((row, idx) => {
                 const kat = row['Tingkat Ketangguhan Desa'];
                 const indeks = parseIndeks(row['Indeks Desa Tangguh']).toFixed(2).replace('.', ',');
                 return (
@@ -300,7 +331,7 @@ export default function Pkd() {
                   </tr>
                 );
               })}
-              {filteredData.length === 0 && (
+              {paginatedData.length === 0 && (
                 <tr>
                   <td colSpan={7} className="py-6 text-center text-slate-500">
                     Tidak ada data yang sesuai dengan filter.
@@ -310,6 +341,32 @@ export default function Pkd() {
             </tbody>
           </table>
         </div>
+
+        {/* Pagination */}
+        {filteredData.length > PAGE_SIZE && (
+          <div className="flex items-center justify-between gap-3 mt-4 pt-4 border-t border-slate-100 text-xs">
+            <button
+              type="button"
+              onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+              disabled={safePage === 1}
+              className="px-3 py-1.5 rounded-lg border border-slate-300 font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            >
+              ← Sebelumnya
+            </button>
+            <span className="text-slate-600">
+              Halaman <span className="font-bold text-[#0F2A4A]">{safePage}</span> dari{' '}
+              <span className="font-bold text-[#0F2A4A]">{totalPages}</span>
+            </span>
+            <button
+              type="button"
+              onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+              disabled={safePage === totalPages}
+              className="px-3 py-1.5 rounded-lg border border-slate-300 font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            >
+              Berikutnya →
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
