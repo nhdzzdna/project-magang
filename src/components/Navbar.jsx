@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import logoBpbd from '../assets/logo.png';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Beranda', end: true },
@@ -13,30 +14,19 @@ export default function Navbar() {
 
   return (
     <header className="bg-[#0F2A4A] text-white shadow-sm sticky top-0 z-[1000]">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-6 py-3.5 flex items-center justify-between gap-4">
         {/* Brand / Logo */}
         <Link to="/" className="flex items-center gap-3 shrink-0">
-          <span className="w-9 h-9 rounded-full bg-orange-500 flex items-center justify-center shadow-sm">
-            <svg
-              className="w-5 h-5 text-white"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
-              <path d="M12 8v8" />
-              <path d="M8.5 11.5h7" />
-            </svg>
-          </span>
+          <img
+            src={logoBpbd}
+            alt="Logo BPBD DIY"
+            className="w-10 h-10 object-contain shrink-0"
+          />
           <span
             className="font-bold text-base md:text-lg tracking-tight"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            Portal Data BPBD DIY
+            BPBD DIY
           </span>
         </Link>
 
