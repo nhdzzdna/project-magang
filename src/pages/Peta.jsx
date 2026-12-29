@@ -1,7 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import L from 'leaflet';
-import { GeoJSON, MapContainer, Marker, TileLayer, useMap } from 'react-leaflet';
+import { Layers } from 'lucide-react';
+import {
+  CircleMarker,
+  GeoJSON,
+  MapContainer,
+  Pane,
+  Popup,
+  TileLayer,
+  Tooltip,
+  useMap,
+} from 'react-leaflet';
 import { loadCsv } from '../utils/csvLoader';
 import {
   buildDesaKabupatenLookup,
@@ -10,26 +20,43 @@ import {
   resolveKabupaten,
 } from '../utils/wilayah';
 
-const OSM_URL = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
-const OSM_ATTRIBUTION =
-  '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
-
-const PKD_COLOR = {
-  'Tangguh Utama': '#16A34A',
-  'Tangguh Madya': '#EAB308',
-  'Tangguh Pratama': '#DC2626',
+const BASEMAPS = {
+  satellite: {
+    label: 'Satelit',
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+    attribution:
+      'Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community',
+  },
+  osm: {
+    label: 'Peta Jalan',
+    url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+    attribution:
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  },
 };
 
-const PKD_SHORT = {
-  'Tangguh Utama': 'Utama',
-  'Tangguh Madya': 'Madya',
-  'Tangguh Pratama': 'Pratama',
+const PKD_COLOR = {
+  'Tangguh Utama': '#22C55E',
+  'Tangguh Madya': '#EAB308',
+  'Tangguh Pratama': '#EF4444',
+};
+
+const PKD_BADGE = {
+  'Tangguh Utama': 'bg-green-100 text-green-800',
+  'Tangguh Madya': 'bg-yellow-100 text-yellow-800',
+  'Tangguh Pratama': 'bg-red-100 text-red-800',
 };
 
 const BAHAYA_COLOR = {
-  TINGGI: '#DC2626',
+  TINGGI: '#EF4444',
   SEDANG: '#EAB308',
-  RENDAH: '#16A34A',
+  RENDAH: '#22C55E',
+};
+
+const BAHAYA_BADGE = {
+  TINGGI: 'bg-red-100 text-red-800',
+  SEDANG: 'bg-yellow-100 text-yellow-800',
+  RENDAH: 'bg-green-100 text-green-800',
 };
 
 const BAHAYA_LABEL = {
@@ -45,32 +72,11 @@ function parseIndeks(val) {
   return parseFloat(String(val).replace(',', '.')) || 0;
 }
 
-function getDominantEntry(countsObj) {
-  const entries = Object.entries(countsObj).filter(([, count]) => count > 0);
-  if (entries.length === 0) return null;
-  entries.sort((a, b) => b[1] - a[1]);
-  return entries[0];
-}
-
 function escapeHtml(text) {
   return String(text || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
-}
-
-function createRegionLabelIcon(shortName, subtitle, isCompact, hasData) {
-  const nameSize = isCompact ? '10px' : '12px';
-  const subSize = isCompact ? '9px' : '10px';
-  const subText = hasData ? subtitle : 'Belum ada data';
-  return L.divIcon({
-    className: 'bg-transparent border-0',
-    html: `<div style="transform:translate(-50%,-50%);text-align:center;pointer-events:none;white-space:nowrap;font-family:'Montserrat',sans-serif;text-shadow:0 1px 3px rgba(15,42,74,0.95),0 0 2px rgba(15,42,74,0.95);">
-      <div style="font-size:${nameSize};font-weight:800;color:#ffffff;line-height:1.15;">${escapeHtml(shortName)}</div>
-      <div style="font-size:${subSize};font-weight:700;color:#f8fafc;line-height:1.2;font-family:'Lato',sans-serif;">${escapeHtml(subText)}</div>
-    </div>`,
-    iconSize: [0, 0],
-  });
 }
 
 function FitGeoJsonBounds({ geoData }) {
@@ -80,7 +86,7 @@ function FitGeoJsonBounds({ geoData }) {
     const layer = L.geoJSON(geoData);
     const bounds = layer.getBounds();
     if (bounds.isValid()) {
-      map.fitBounds(bounds, { padding: [20, 20] });
+      map.fitBounds(bounds, { padding: [16, 16] });
     }
   }, [geoData, map]);
   return null;
@@ -90,10 +96,14 @@ export default function Peta() {
   const [pkdData, setPkdData] = useState([]);
   const [bahayaData, setBahayaData] = useState([]);
   const [geoData, setGeoData] = useState(null);
+  const [desaCoords, setDesaCoords] = useState({});
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [selectedLayer, setSelectedLayer] = useState('pkd');
   const [selectedRegion, setSelectedRegion] = useState(null);
+  const [basemap, setBasemap] = useState('satellite');
+  const [showBasemapMenu, setShowBasemapMenu] = useState(false);
+
   const geoJsonRef = useRef(null);
   const selectedRegionRef = useRef(null);
 
@@ -109,11 +119,16 @@ export default function Peta() {
         if (!res.ok) throw new Error('Gagal memuat GeoJSON DIY');
         return res.json();
       }),
+      fetch('/data/diy_desa_coords.json').then((res) => {
+        if (!res.ok) throw new Error('Gagal memuat koordinat desa DIY');
+        return res.json();
+      }),
     ])
-      .then(([pkdRows, bahayaRows, geoJson]) => {
+      .then(([pkdRows, bahayaRows, geoJson, coords]) => {
         setPkdData(pkdRows);
         setBahayaData(bahayaRows);
         setGeoData(geoJson);
+        setDesaCoords(coords);
         setLoading(false);
       })
       .catch((err) => {
@@ -181,93 +196,130 @@ export default function Peta() {
     return stats;
   }, [bahayaData, lookup]);
 
-  const regionVisuals = useMemo(() => {
-    return DIY_REGIONS.map((region) => {
-      if (selectedLayer === 'pkd') {
-        const info = pkdByRegion[region.name];
-        const dominant = info ? getDominantEntry(info.counts) : null;
-        const color = dominant ? PKD_COLOR[dominant[0]] : '#475569';
+  // Titik desa/kalurahan untuk layer aktif
+  const pointFeatures = useMemo(() => {
+    if (selectedLayer === 'pkd') {
+      return pkdData
+        .map((row, idx) => {
+          const desa = String(row['Desa'] || '').trim();
+          const kec = String(row['Kecamatan'] || '').trim();
+          const kab = String(row['Kab/Kota'] || '').trim();
+          const coord = desaCoords[`${desa.toLowerCase()}|${kec.toLowerCase()}`];
+          if (!coord) return null;
+          const kategori = row['Tingkat Ketangguhan Desa'];
+          return {
+            id: `pkd-${desa}-${kec}-${idx}`,
+            position: coord,
+            desa,
+            kec,
+            kab,
+            label: kategori,
+            color: PKD_COLOR[kategori] || '#94A3B8',
+            badgeClass: PKD_BADGE[kategori] || 'bg-slate-100 text-slate-700',
+            indeks: parseIndeks(row['Indeks Desa Tangguh']).toFixed(2).replace('.', ','),
+            tahun: row['Tahun'],
+            isPkd: true,
+          };
+        })
+        .filter(Boolean);
+    }
+
+    return bahayaData
+      .filter((row) => row['Ancaman Bencana'] === selectedLayer)
+      .map((row, idx) => {
+        const desa = String(row['Desa/Kalurahan'] || '').trim();
+        const kec = String(row['Kecamatan'] || '').trim();
+        const kab = resolveKabupaten(desa, kec, lookup);
+        const coord = desaCoords[`${desa.toLowerCase()}|${kec.toLowerCase()}`];
+        if (!coord) return null;
+        const kelas = row['Kelas'];
         return {
-          ...region,
+          id: `bahaya-${desa}-${kec}-${idx}`,
+          position: coord,
+          desa,
+          kec,
+          kab,
+          ancaman: selectedLayer,
+          label: BAHAYA_LABEL[kelas] || kelas,
+          color: BAHAYA_COLOR[kelas] || '#94A3B8',
+          badgeClass: BAHAYA_BADGE[kelas] || 'bg-slate-100 text-slate-700',
+          isPkd: false,
+        };
+      })
+      .filter(Boolean);
+  }, [selectedLayer, pkdData, bahayaData, desaCoords, lookup]);
+
+  const regionStatsMap = useMemo(() => {
+    const map = {};
+    DIY_REGIONS.forEach(({ name }) => {
+      if (selectedLayer === 'pkd') {
+        const info = pkdByRegion[name];
+        map[name] = {
+          name,
           total: info?.total || 0,
           hasData: (info?.total || 0) > 0,
-          dominantLabel: dominant ? PKD_SHORT[dominant[0]] : 'Belum ada data',
-          dominantFull: dominant ? dominant[0] : 'Belum tercakup',
-          dominantCount: dominant ? dominant[1] : 0,
-          color,
           counts: info?.counts || {},
           avgIndeks:
             info && info.total > 0
               ? (info.indeksSum / info.total).toFixed(2).replace('.', ',')
               : null,
         };
+      } else {
+        const info = bahayaByRegion[name]?.[selectedLayer];
+        map[name] = {
+          name,
+          total: info?.total || 0,
+          hasData: (info?.total || 0) > 0,
+          counts: info?.counts || { TINGGI: 0, SEDANG: 0, RENDAH: 0 },
+          avgIndeks: null,
+        };
       }
-
-      const info = bahayaByRegion[region.name]?.[selectedLayer];
-      const dominant = info ? getDominantEntry(info.counts) : null;
-      const color = dominant ? BAHAYA_COLOR[dominant[0]] : '#475569';
-      return {
-        ...region,
-        total: info?.total || 0,
-        hasData: (info?.total || 0) > 0,
-        dominantLabel: dominant ? BAHAYA_LABEL[dominant[0]] : 'Belum ada data',
-        dominantFull: dominant ? BAHAYA_LABEL[dominant[0]] : 'Belum tercakup',
-        dominantCount: dominant ? dominant[1] : 0,
-        color,
-        counts: info?.counts || { TINGGI: 0, SEDANG: 0, RENDAH: 0 },
-        avgIndeks: null,
-      };
-    });
-  }, [selectedLayer, pkdByRegion, bahayaByRegion]);
-
-  const regionVisualMap = useMemo(() => {
-    const map = {};
-    regionVisuals.forEach((r) => {
-      map[r.name] = r;
     });
     return map;
-  }, [regionVisuals]);
+  }, [selectedLayer, pkdByRegion, bahayaByRegion]);
 
-  const getFeatureStyle = (feature, currentSelected = selectedRegion) => {
+  const getBoundaryStyle = (feature, currentSelected = selectedRegion) => {
     const regionName = GEOJSON_NAME_TO_REGION[feature?.properties?.name];
-    const visual = regionVisualMap[regionName];
     const isSelected = regionName === currentSelected;
+    const isSat = basemap === 'satellite';
 
-    if (!visual || !visual.hasData) {
+    if (isSelected) {
       return {
-        color: isSelected ? '#0F2A4A' : '#475569',
-        weight: isSelected ? 3 : 1.5,
-        dashArray: '6 5',
-        fillColor: '#334155',
-        fillOpacity: isSelected ? 0.52 : 0.32,
+        color: '#FACC15',
+        weight: 3.5,
+        dashArray: null,
+        fillColor: '#FACC15',
+        fillOpacity: 0.08,
       };
     }
 
     return {
-      color: isSelected ? '#0F2A4A' : '#1E293B',
-      weight: isSelected ? 3.5 : 1.5,
-      dashArray: null,
-      fillColor: visual.color,
-      fillOpacity: isSelected ? 0.78 : 0.58,
+      color: isSat ? '#0F172A' : '#1E293B',
+      weight: isSat ? 2 : 1.75,
+      dashArray: '6 4',
+      fillColor: '#FFFFFF',
+      fillOpacity: 0.02,
     };
   };
 
   useEffect(() => {
     if (geoJsonRef.current) {
-      geoJsonRef.current.setStyle(getFeatureStyle);
+      geoJsonRef.current.setStyle((feature) =>
+        getBoundaryStyle(feature, selectedRegion)
+      );
     }
   });
 
   const handleEachFeature = (feature, layer) => {
     const regionName = GEOJSON_NAME_TO_REGION[feature?.properties?.name];
     if (!regionName) return;
-    const visual = regionVisualMap[regionName];
+    const stats = regionStatsMap[regionName];
 
-    const tooltipContent = visual?.hasData
-      ? `<strong>${escapeHtml(regionName)}</strong><br/>Dominan: ${escapeHtml(visual.dominantFull)} (${visual.dominantCount}/${visual.total} desa)`
+    const tip = stats?.hasData
+      ? `<strong>${escapeHtml(regionName)}</strong><br/>${stats.total} desa/kalurahan`
       : `<strong>${escapeHtml(regionName)}</strong><br/>Belum ada data pada layer ini`;
 
-    layer.bindTooltip(tooltipContent, {
+    layer.bindTooltip(tip, {
       sticky: true,
       direction: 'auto',
       opacity: 0.95,
@@ -277,35 +329,41 @@ export default function Peta() {
       click: () => setSelectedRegion(regionName),
       mouseover: (e) => {
         if (regionName !== selectedRegionRef.current) {
-          e.target.setStyle({ weight: 2.5, fillOpacity: visual?.hasData ? 0.72 : 0.45 });
+          e.target.setStyle({
+            color: '#FACC15',
+            weight: 2.5,
+            dashArray: null,
+            fillOpacity: 0.06,
+          });
         }
       },
       mouseout: (e) => {
-        e.target.setStyle(getFeatureStyle(feature, selectedRegionRef.current));
+        e.target.setStyle(getBoundaryStyle(feature, selectedRegionRef.current));
       },
     });
   };
 
-  const activeRegionData = selectedRegion ? regionVisualMap[selectedRegion] || null : null;
-
-  const hasMissingRegion = regionVisuals.some((r) => !r.hasData);
+  const activeRegionData = selectedRegion ? regionStatsMap[selectedRegion] || null : null;
+  const hasMissingRegion = Object.values(regionStatsMap).some((r) => !r.hasData);
 
   const legendItems = [
     ...(selectedLayer === 'pkd'
       ? [
-          { label: 'Tangguh Utama', color: '#16A34A', dashed: false },
+          { label: 'Tangguh Utama', color: '#22C55E', dashed: false },
           { label: 'Tangguh Madya', color: '#EAB308', dashed: false },
-          { label: 'Tangguh Pratama', color: '#DC2626', dashed: false },
+          { label: 'Tangguh Pratama', color: '#EF4444', dashed: false },
         ]
       : [
-          { label: 'Tinggi', color: '#DC2626', dashed: false },
+          { label: 'Tinggi', color: '#EF4444', dashed: false },
           { label: 'Sedang', color: '#EAB308', dashed: false },
-          { label: 'Rendah', color: '#16A34A', dashed: false },
+          { label: 'Rendah', color: '#22C55E', dashed: false },
         ]),
     ...(hasMissingRegion
-      ? [{ label: 'Belum tercakup', color: '#64748B', dashed: true }]
+      ? [{ label: 'Wilayah belum tercakup', color: '#64748B', dashed: true }]
       : []),
   ];
+
+  const activeBasemap = BASEMAPS[basemap];
 
   if (loading) {
     return <p className="text-slate-500 py-8">Memuat peta profil bahaya dan ketangguhan...</p>;
@@ -330,53 +388,158 @@ export default function Peta() {
           Peta Profil Bahaya dan Ketangguhan
         </h2>
         <p className="text-sm text-blue-100 mt-1">
-          Peta batas administrasi 5 kabupaten/kota di DIY berdasarkan kondisi data ketangguhan desa dan ancaman bencana.
+          Sebaran {pointFeatures.length} titik desa/kalurahan di atas citra satelit &amp; batas administrasi Kabupaten/Kota DIY.
         </p>
       </div>
 
-      {/* Layout 2 Kolom sesuai Rancangan */}
+      {/* Layout 2 Kolom */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-        {/* Kolom Kiri: Peta OpenStreetMap + Batas Administrasi GeoJSON Asli */}
+        {/* Kolom Kiri: Peta Satelit + Batas Kab/Kota + Titik Desa */}
         <section className="lg:col-span-8 bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
-          <div className="h-[480px] lg:h-[580px] w-full flex-1">
+          <div className="relative h-[500px] lg:h-[600px] w-full flex-1">
+            {/* Tombol Switcher Basemap ala WebGIS */}
+            <div className="absolute top-3 right-3 z-[500] flex flex-col items-end gap-2">
+              <button
+                type="button"
+                onClick={() => setShowBasemapMenu((v) => !v)}
+                aria-label="Pilih basemap"
+                title="Ganti basemap"
+                className="w-10 h-10 bg-white hover:bg-slate-50 border border-slate-200 rounded-lg shadow-md flex items-center justify-center text-[#0F2A4A] cursor-pointer transition"
+              >
+                <Layers className="w-5 h-5" />
+              </button>
+              {showBasemapMenu && (
+                <div className="bg-white border border-slate-200 rounded-lg shadow-lg p-1.5 flex flex-col gap-1 min-w-[130px]">
+                  {Object.entries(BASEMAPS).map(([key, item]) => (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => {
+                        setBasemap(key);
+                        setShowBasemapMenu(false);
+                      }}
+                      className={`px-3 py-1.5 rounded-md text-xs font-bold text-left transition cursor-pointer ${
+                        basemap === key
+                          ? 'bg-[#0F2A4A] text-white'
+                          : 'text-slate-700 hover:bg-slate-100'
+                      }`}
+                    >
+                      {item.label}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+
             <MapContainer
-              center={[-7.87, 110.42]}
+              center={[-7.86, 110.40]}
               zoom={10}
               scrollWheelZoom
               className="h-full w-full z-0"
             >
-              <TileLayer attribution={OSM_ATTRIBUTION} url={OSM_URL} />
+              <TileLayer
+                key={basemap}
+                attribution={activeBasemap.attribution}
+                url={activeBasemap.url}
+              />
               <FitGeoJsonBounds geoData={geoData} />
 
-              {geoData && (
-                <GeoJSON
-                  ref={geoJsonRef}
-                  key={selectedLayer}
-                  data={geoData}
-                  style={getFeatureStyle}
-                  onEachFeature={handleEachFeature}
-                />
-              )}
+              {/* Batas Kabupaten/Kota */}
+              <Pane name="batas-kabupaten" style={{ zIndex: 410 }}>
+                {geoData && (
+                  <GeoJSON
+                    ref={geoJsonRef}
+                    key={`${selectedLayer}-${basemap}`}
+                    data={geoData}
+                    style={(f) => getBoundaryStyle(f, selectedRegion)}
+                    onEachFeature={handleEachFeature}
+                  />
+                )}
+              </Pane>
 
-              {regionVisuals.map((region) => (
-                <Marker
-                  key={`label-${region.name}-${selectedLayer}`}
-                  position={region.labelPos}
-                  icon={createRegionLabelIcon(
-                    region.shortName,
-                    region.dominantLabel,
-                    region.name === 'Kota Yogyakarta',
-                    region.hasData
-                  )}
-                  interactive={false}
-                />
-              ))}
+              {/* Titik-titik Desa/Kalurahan */}
+              <Pane name="titik-desa" style={{ zIndex: 450 }}>
+                {pointFeatures.map((pt) => {
+                  const isDimmed = selectedRegion && pt.kab !== selectedRegion;
+                  return (
+                    <CircleMarker
+                      key={`${selectedLayer}-${pt.id}`}
+                      center={pt.position}
+                      radius={isDimmed ? 4.5 : 5.5}
+                      pathOptions={{
+                        color: '#0F172A',
+                        weight: 1,
+                        fillColor: pt.color,
+                        fillOpacity: isDimmed ? 0.35 : 0.95,
+                        opacity: isDimmed ? 0.45 : 0.9,
+                      }}
+                      eventHandlers={{
+                        click: () => setSelectedRegion(pt.kab),
+                      }}
+                    >
+                      <Tooltip direction="top" offset={[0, -6]} opacity={0.95}>
+                        <div className="text-xs leading-tight">
+                          <span className="font-bold text-[#0F2A4A]">{pt.desa}</span>
+                          <span className="text-slate-600"> — {pt.label}</span>
+                        </div>
+                      </Tooltip>
+                      <Popup>
+                        <div className="min-w-[180px] space-y-1.5 text-xs">
+                          <p className="text-sm font-bold text-[#0F2A4A] leading-snug border-b border-slate-200 pb-1">
+                            {pt.desa}
+                          </p>
+                          <p className="text-slate-600">
+                            Kec. {pt.kec}, {pt.kab}
+                          </p>
+                          {pt.isPkd ? (
+                            <>
+                              <p className="text-slate-700 pt-0.5">
+                                Indeks Desa Tangguh:{' '}
+                                <strong className="text-[#0F2A4A]">{pt.indeks}</strong>{' '}
+                                <span className="text-slate-400">({pt.tahun})</span>
+                              </p>
+                              <div className="pt-1">
+                                <span
+                                  className={`inline-block px-2 py-0.5 rounded-full text-[11px] font-bold ${pt.badgeClass}`}
+                                >
+                                  {pt.label}
+                                </span>
+                              </div>
+                              <div className="pt-2">
+                                <Link
+                                  to={`/pkd/${encodeURIComponent(pt.desa)}`}
+                                  className="text-xs font-bold text-orange-600 hover:text-orange-700 hover:underline"
+                                >
+                                  Lihat Detail Desa →
+                                </Link>
+                              </div>
+                            </>
+                          ) : (
+                            <>
+                              <p className="text-slate-700 pt-0.5">
+                                Ancaman: <strong className="text-[#0F2A4A]">{pt.ancaman}</strong>
+                              </p>
+                              <div className="pt-1">
+                                <span
+                                  className={`inline-block px-2 py-0.5 rounded-full text-[11px] font-bold ${pt.badgeClass}`}
+                                >
+                                  Kelas {pt.label}
+                                </span>
+                              </div>
+                            </>
+                          )}
+                        </div>
+                      </Popup>
+                    </CircleMarker>
+                  );
+                })}
+              </Pane>
             </MapContainer>
           </div>
 
           <div className="px-4 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-            <span>Batas wilayah Kabupaten/Kota DIY (GeoJSON) diwarnai berdasarkan kelas dominan CSV.</span>
-            <span>Arahkan kursor / klik wilayah untuk detail.</span>
+            <span>Klik titik desa untuk detail, atau klik batas wilayah untuk sorotan &amp; ringkasan.</span>
+            <span>Koordinat desa &amp; batas wilayah: OpenStreetMap.</span>
           </div>
         </section>
 
@@ -446,21 +609,24 @@ export default function Peta() {
             <div className="mt-5 pt-4 border-t border-slate-100">
               <p className="text-xs font-bold text-[#0F2A4A] mb-2.5">
                 {selectedLayer === 'pkd'
-                  ? 'Tingkat ketangguhan dominan'
-                  : `Kelas bahaya ${selectedLayer.toLowerCase()} dominan`}
+                  ? 'Tingkat ketangguhan desa'
+                  : `Kelas bahaya ${selectedLayer.toLowerCase()}`}
               </p>
               <div className="space-y-2 text-xs text-slate-700">
                 {legendItems.map((item) => (
                   <div key={item.label} className="flex items-center gap-2.5">
                     <span
-                      className="w-4 h-4 rounded shrink-0"
+                      className="w-3.5 h-3.5 rounded-full shrink-0"
                       style={
                         item.dashed
                           ? {
                               border: `2px dashed ${item.color}`,
                               backgroundColor: 'transparent',
                             }
-                          : { backgroundColor: item.color }
+                          : {
+                              backgroundColor: item.color,
+                              border: '1px solid #0F172A',
+                            }
                       }
                     />
                     <span>{item.label}</span>
@@ -482,7 +648,7 @@ export default function Peta() {
                 aria-label="Pilih wilayah"
                 className="px-2 py-1 border border-slate-300 rounded-lg text-xs bg-white focus:outline-none focus:ring-2 focus:ring-orange-500"
               >
-                <option value="">Pilih wilayah</option>
+                <option value="">Semua wilayah</option>
                 {DIY_REGIONS.map((r) => (
                   <option key={r.name} value={r.name}>
                     {r.name}
@@ -492,9 +658,14 @@ export default function Peta() {
             </div>
 
             {!activeRegionData ? (
-              <p className="text-sm text-slate-500">
-                Klik wilayah di peta untuk melihat ringkasannya.
-              </p>
+              <div className="space-y-2 text-sm text-slate-500">
+                <p>
+                  Menampilkan <strong className="text-[#0F2A4A]">{pointFeatures.length}</strong> titik desa/kalurahan di seluruh DIY.
+                </p>
+                <p className="text-xs">
+                  Klik salah satu titik desa atau batas kabupaten/kota di peta untuk melihat ringkasannya.
+                </p>
+              </div>
             ) : !activeRegionData.hasData ? (
               <div className="bg-slate-50 border border-dashed border-slate-300 rounded-lg p-3.5 text-xs text-slate-600">
                 {selectedLayer === 'pkd'
